@@ -14,5 +14,22 @@ Gestion de la carte globale, voyager
 
 Santé mentale : conséquence environnement
 
+Conditions de fail et  de victoire
+
+Création de perso
+
+Jet de TOC
+
+Combat tour par tour
+
+Gestion d'un groupe
+
+Inventaire
+
+Interaction objet
+
+
+
+
 
 
